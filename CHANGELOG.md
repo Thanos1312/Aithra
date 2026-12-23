@@ -10,6 +10,32 @@ A Greek version of these notes follows the English section.
 
 ---
 
+## [1.6-beta] — Encrypted backup, local Wi-Fi transfer, and password vault
+
+**Offline encrypted backup, zero-server local transfer, and a local password vault. The GitHub auto-updater from 1.5-beta remains available.**
+
+### Added
+
+- **Offline AES-256-GCM encrypted backup** as a `.aithra` file:
+  - Key derivation with **PBKDF2-HMAC-SHA256** and **120,000 iterations**.
+  - Restore with **Merge** or **Replace**.
+- **Zero-server local Wi-Fi transfer**:
+  - Pair with a **6-digit PIN** and a **QR code**.
+  - **Android-to-Android** and **Android-to-PC** (browser) transfer on the same local network.
+  - The transfer session **stops automatically after 5 minutes**.
+- **Local encrypted password vault**:
+  - Secrets protected with **Android Keystore AES-256-GCM**.
+  - **Android WebView Autofill** for saved logins.
+- **GitHub Auto-Updater** remains available: automatic check at most once every 24 hours, manual check in **Settings → About**, confirmation before download, SHA-256 verification, and handoff to Android’s installer.
+
+### Verification
+
+- APK: `versionCode 7`, `versionName 1.6-beta`, `3,933,733` bytes (3.75 MB).
+- SHA-256: `05c7d35574bb67fe46273d366086dc8f44d3080d65df3ce23b8ac9271f317c0b`.
+- Direct download: [Aithra-1.6-beta.apk](https://focus-nest-studio.vercel.app/downloads/Aithra-1.6-beta.apk).
+
+---
+
 ## [1.5-beta] — Built-in GitHub Auto-Updater
 
 **In-app updates from GitHub, with user confirmation before every download.**
@@ -148,6 +174,24 @@ A Greek version of these notes follows the English section.
 Χωρίς διαφημίσεις, trackers, crypto ή telemetry, και καμία σύνδεση σε δικούς μας servers.  
 Πακέτο: `com.thanos.aithra`. Όλες οι εκδόσεις έχουν την ίδια υπογραφή, οπότε κάθε νέα εγκαθίσταται πάνω στην προηγούμενη.  
 Δεν υπάρχει στο Play Store· η εγκατάσταση γίνεται χειροκίνητα («εγκατάσταση άγνωστων εφαρμογών»).
+
+## 1.6-beta
+
+**Κρυπτογραφημένο αντίγραφο ασφαλείας, τοπική μεταφορά Wi-Fi και θησαυροφυλάκιο κωδικών**
+
+- **Κρυπτογραφημένο αντίγραφο ασφαλείας εκτός σύνδεσης** σε αρχείο `.aithra`:
+  - Κρυπτογράφηση **AES-256-GCM**.
+  - Παραγωγή κλειδιού με **PBKDF2-HMAC-SHA256** και **120.000 επαναλήψεις**.
+  - Επαναφορά με **Συγχώνευση** ή **Αντικατάσταση**.
+- **Τοπική μεταφορά μέσω Wi-Fi χωρίς server**:
+  - Σύζευξη με **PIN 6 ψηφίων** και **κωδικό QR**.
+  - Μεταφορά **Android προς Android** και **Android προς υπολογιστή** μέσω browser, στο ίδιο τοπικό δίκτυο.
+  - Η συνεδρία μεταφοράς **σταματά αυτόματα μετά από 5 λεπτά**.
+- **Τοπικό κρυπτογραφημένο θησαυροφυλάκιο κωδικών**:
+  - Προστασία με **Android Keystore AES-256-GCM**.
+  - **Αυτόματη συμπλήρωση Android WebView** για αποθηκευμένες συνδέσεις.
+- Ο **μηχανισμός ενημερώσεων από το GitHub** παραμένει διαθέσιμος: αυτόματος έλεγχος το πολύ μία φορά ανά 24 ώρες, χειροκίνητος έλεγχος στις **Ρυθμίσεις → Σχετικά**, επιβεβαίωση πριν από τη λήψη, επαλήθευση SHA-256 και παράδοση στον εγκαταστάτη του Android.
+- **Σημείωση ελέγχου:** Το APK (`versionCode 7`, `versionName 1.6-beta`, `3.933.733 bytes`, SHA-256 `05c7d35574bb67fe46273d366086dc8f44d3080d65df3ce23b8ac9271f317c0b`) είναι διαθέσιμο από το [Aithra-1.6-beta.apk](https://focus-nest-studio.vercel.app/downloads/Aithra-1.6-beta.apk).
 
 ## 1.5-beta
 

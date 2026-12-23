@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5-beta",
-  "apkUrl": "https://focus-nest-studio.vercel.app/downloads/Aithra-1.5-beta.apk",
-  "sha256": "9cc38ae2d3cd288b1bfdf044028e1e68e489870e005315f69210246631e6f4d9",
-  "sizeBytes": 3883917,
-  "notes": "In-app GitHub auto-updater (automatic 24h check + manual check in Settings -> About), user confirmation dialog, download progress with SHA-256 verification, and Android installer handoff."
+  "versionCode": 7,
+  "versionName": "1.6-beta",
+  "apkUrl": "https://focus-nest-studio.vercel.app/downloads/Aithra-1.6-beta.apk",
+  "sha256": "05c7d35574bb67fe46273d366086dc8f44d3080d65df3ce23b8ac9271f317c0b",
+  "sizeBytes": 3933733,
+  "releaseNotes": "Offline AES-256-GCM encrypted .aithra backup; Zero-Server Local Wi-Fi Transfer with 6-digit PIN and QR (Android-to-Android and Android-to-PC); Local Encrypted Password Vault with Android Autofill; GitHub Auto-Updater."
 }
