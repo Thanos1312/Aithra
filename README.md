@@ -1,12 +1,12 @@
 <div align="center">
 
-# Aithra Browser — Privacy-Focused Android Browser (`v1.4 Beta`)
+# Aithra Browser — Privacy-Focused Android Browser (`v1.6 Beta`)
 
 **Private browsing, clean as a clear sky.**  
 A free Android browser with built-in ad and tracker blocking, private tabs, Speed Dial, and Material 3 themes. No ads, no telemetry, and no developer servers.
 
 [![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#android-80-compatibility)
-[![Version 1.4-beta](https://img.shields.io/badge/Version-1.4--beta-6C4DFF?style=for-the-badge)](CHANGELOG.md)
+[![Version 1.6-beta](https://img.shields.io/badge/Version-1.6--beta-6C4DFF?style=for-the-badge)](CHANGELOG.md)
 [![Weekly Updates](https://img.shields.io/badge/Updates-Weekly-0EA5E9?style=for-the-badge)](#weekly-updates)
 [![Please Donate](https://img.shields.io/badge/Please%20Donate-Revolut-EC4899?style=for-the-badge)](https://revolut.me/giouva)
 
@@ -50,6 +50,8 @@ Real Aithra screens from the current Android build.
 - A home screen with **Speed Dial**
 - **Material 3** light, dark, and colour themes
 - **Reader Mode**, bookmarks import/export, and private search
+- **Offline AES-256-GCM encrypted backup** (`.aithra`), **local Wi-Fi transfer**, and a **local password vault**
+- A **built-in GitHub auto-updater** that checks `Thanos1312/Aithra` and asks before installing
 - **Weekly updates** that install over the previous APK and keep your data
 
 Aithra is **100% free**. It is distributed as an APK, outside Google Play. Package ID: `com.thanos.aithra`.
@@ -60,12 +62,13 @@ Aithra is **100% free**. It is distributed as an APK, outside Google Play. Packa
 
 | | |
 |---|---|
-| **Direct APK** | [Aithra-1.4-beta.apk](https://focus-nest-studio.vercel.app/downloads/Aithra-1.4-beta.apk) · **3.69 MB** |
-| **Mirror** | [Google Drive](https://drive.google.com/file/d/16NcFLrpgWb7ua6YBSvYmvuyN5joTNkyu/view?usp=drivesdk) |
+| **Direct APK** | [Aithra-1.6-beta.apk](https://focus-nest-studio.vercel.app/downloads/Aithra-1.6-beta.apk) · **3.75 MB** (`3,933,733` bytes) |
 | **Package ID** | `com.thanos.aithra` |
+| **Version** | `1.6-beta` (`versionCode 7`) |
 | **Android** | 8.0+ (API 26–34) |
 | **Signature** | APK Signature Scheme v2 verified |
-| **SHA-256** | `879ae43f940a1127ae696985b22da1ddce3c4ba42e1bb43abd06c330d6b2c7a4` |
+| **SHA-256** | `05c7d35574bb67fe46273d366086dc8f44d3080d65df3ce23b8ac9271f317c0b` |
+| **Update manifest** | [`update.json`](update.json) |
 
 Need a shorter install sheet? See **[INSTALL_ANDROID.md](INSTALL_ANDROID.md)**. Full version history: **[CHANGELOG.md](CHANGELOG.md)**.
 
@@ -84,8 +87,8 @@ Each weekly APK typically includes:
 
 Updating is simple and keeps your data:
 
-1. Download the new weekly `Aithra-*.apk`.
-2. Open it and tap **Install**.
+1. From **1.5-beta** onward, Aithra can check GitHub for a newer build and ask you before downloading. You can also download the new weekly `Aithra-*.apk` yourself. Current public build: **1.6-beta**.
+2. Confirm the update, or open the downloaded APK and tap **Install**.
 3. Android upgrades Aithra **in place**. Your bookmarks, Speed Dial, themes, and settings stay on the phone.
 
 Every public build uses the same package ID and the same signing key, so a newer APK installs over the previous one. You do not need to uninstall first.
@@ -98,12 +101,11 @@ Complete step-by-step guide. The same steps work for the first install and for w
 
 ### 1. Download the APK
 
-On your Android phone, download [`Aithra-1.4-beta.apk`](https://focus-nest-studio.vercel.app/downloads/Aithra-1.4-beta.apk).  
-If the direct link is unavailable, use the [Google Drive mirror](https://drive.google.com/file/d/16NcFLrpgWb7ua6YBSvYmvuyN5joTNkyu/view?usp=drivesdk).
+On your Android phone, download [`Aithra-1.6-beta.apk`](https://focus-nest-studio.vercel.app/downloads/Aithra-1.6-beta.apk).
 
 ### 2. Open the downloaded file
 
-Open `Aithra-1.4-beta.apk` from your browser’s **Downloads** list or from the **Files** app.
+Open `Aithra-1.6-beta.apk` from your browser’s **Downloads** list or from the **Files** app.
 
 ### 3. Allow installs from this source
 
@@ -127,18 +129,18 @@ Tap **More details** → **Install anyway**.
 On a computer, after downloading the APK:
 
 ```bash
-sha256sum Aithra-1.4-beta.apk
+sha256sum Aithra-1.6-beta.apk
 ```
 
 The hash must be:
 
 ```text
-879ae43f940a1127ae696985b22da1ddce3c4ba42e1bb43abd06c330d6b2c7a4
+05c7d35574bb67fe46273d366086dc8f44d3080d65df3ce23b8ac9271f317c0b
 ```
 
 ### 7. Weekly updates
 
-Download the new weekly APK and tap **Install**. Android upgrades Aithra in place and keeps your bookmarks, Speed Dial, and themes.
+From **1.5-beta**, use **Settings → About → Check for updates**, or download the new weekly APK and tap **Install**. Android upgrades Aithra in place and keeps your bookmarks, Speed Dial, and themes. The in-app updater always asks before downloading, verifies SHA-256, and then hands the APK to Android’s installer.
 
 Stuck? See the troubleshooting section in **[INSTALL_ANDROID.md](INSTALL_ANDROID.md)**.
 
@@ -214,6 +216,40 @@ That makes it easy to bring bookmarks from another browser, or to keep a backup 
 
 Default search is **Clean Search** (SearXNG). You can also choose DuckDuckGo, Brave Search, Startpage, Mojeek, or a custom engine.
 
+### Offline encrypted backup (`.aithra`)
+
+From **1.6-beta**, Aithra can export and restore an **offline AES-256-GCM** backup file:
+
+- File type: **`.aithra`**
+- Key derivation: **PBKDF2-HMAC-SHA256** with **120,000 iterations**
+- Restore modes: **Merge** (combine with data already on the phone) or **Replace** (overwrite local data with the backup)
+- The backup stays on the device or on storage you choose. It is not uploaded to a developer server.
+
+### Zero-server local Wi-Fi transfer
+
+Move Aithra data between devices on the same Wi-Fi, with no Aithra cloud:
+
+- Pair with a **6-digit PIN** and a **QR code**
+- **Phone-to-phone** (Android to Android) and **phone-to-PC** in a browser
+- The local transfer session **stops automatically after 5 minutes**
+
+### Local encrypted password vault
+
+- Passwords stay in a **local encrypted vault** protected with **Android Keystore AES-256-GCM**
+- **Android WebView Autofill** can fill saved logins on sites you visit
+- Vault data is not sent to a developer server
+
+### Built-in GitHub Auto-Updater
+
+From **1.5-beta**, Aithra can update itself from **`Thanos1312/Aithra`**:
+
+- **Automatic check** in the background at most once every **24 hours** on startup. If the phone is offline or already up to date, the check stays quiet.
+- **Manual check** in **Settings → About**, with the current version shown (`1.6-beta`).
+- Primary source is GitHub Releases (`/releases/latest`), with fallback to this repository’s [`update.json`](update.json).
+- A Material 3 dialog shows the release notes and APK size. **Nothing downloads or installs until you confirm.**
+- Download progress with a cancel button, an HTTPS host allowlist, and **SHA-256** verification when a hash is provided.
+- If Android needs *Install unknown apps*, Aithra opens that setting and then hands the APK to **Android’s installer**.
+
 ### Android 8.0+ compatibility
 
 | Requirement | Detail |
@@ -261,7 +297,7 @@ Inside the app, **Please Donate** is a quiet button in the main menu, in Setting
 
 </div>
 
-**Aithra Browser** είναι δωρεάν browser για **Android 8.0+** με έμφαση στην ιδιωτικότητα. Έκδοση **`v1.4 Beta`**. Χωρίς διαφημίσεις, χωρίς tracking, χωρίς λογαριασμό και χωρίς σύνδεση σε δικούς μας servers.
+**Aithra Browser** είναι δωρεάν browser για **Android 8.0+** με έμφαση στην ιδιωτικότητα. Έκδοση **`v1.6 Beta`**. Χωρίς διαφημίσεις, χωρίς tracking, χωρίς λογαριασμό και χωρίς σύνδεση σε δικούς μας servers.
 
 ### Στιγμιότυπα
 
@@ -288,7 +324,7 @@ Inside the app, **Please Donate** is a quiet button in the main menu, in Setting
 
 ### Τι είναι το Aithra
 
-Browser για Android με αποκλεισμό διαφημίσεων και trackers, ιδιωτικές καρτέλες, Speed Dial, θέματα Material 3, λειτουργία ανάγνωσης και εισαγωγή/εξαγωγή σελιδοδεικτών. Οι ενημερώσεις έρχονται κάθε εβδομάδα και εγκαθίστανται πάνω στην προηγούμενη έκδοση, χωρίς να χάνονται τα δεδομένα σου.
+Browser για Android με αποκλεισμό διαφημίσεων και trackers, ιδιωτικές καρτέλες, Speed Dial, θέματα Material 3, λειτουργία ανάγνωσης και εισαγωγή/εξαγωγή σελιδοδεικτών. Από την **1.6-beta** υπάρχουν κρυπτογραφημένο αντίγραφο ασφαλείας `.aithra`, τοπική μεταφορά μέσω Wi-Fi και τοπικό θησαυροφυλάκιο κωδικών. Από την **1.5-beta** υπάρχει ενσωματωμένος μηχανισμός ενημερώσεων από το GitHub (`Thanos1312/Aithra`), που ρωτά πάντα πριν από τη λήψη. Οι ενημερώσεις έρχονται κάθε εβδομάδα και εγκαθίστανται πάνω στην προηγούμενη έκδοση, χωρίς να χάνονται τα δεδομένα σου.
 
 Πακέτο: `com.thanos.aithra`. Δεν υπάρχει στο Google Play.
 
@@ -296,12 +332,13 @@ Browser για Android με αποκλεισμό διαφημίσεων και t
 
 | | |
 |---|---|
-| **Άμεση λήψη APK** | [Aithra-1.4-beta.apk](https://focus-nest-studio.vercel.app/downloads/Aithra-1.4-beta.apk) · **3.69 MB** |
-| **Καθρέφτης** | [Google Drive](https://drive.google.com/file/d/16NcFLrpgWb7ua6YBSvYmvuyN5joTNkyu/view?usp=drivesdk) |
+| **Άμεση λήψη APK** | [Aithra-1.6-beta.apk](https://focus-nest-studio.vercel.app/downloads/Aithra-1.6-beta.apk) · **3.75 MB** (`3.933.733` bytes) |
 | **Package ID** | `com.thanos.aithra` |
+| **Έκδοση** | `1.6-beta` (`versionCode 7`) |
 | **Android** | 8.0+ (API 26–34) |
 | **Υπογραφή** | APK Signature Scheme v2 verified |
-| **SHA-256** | `879ae43f940a1127ae696985b22da1ddce3c4ba42e1bb43abd06c330d6b2c7a4` |
+| **SHA-256** | `05c7d35574bb67fe46273d366086dc8f44d3080d65df3ce23b8ac9271f317c0b` |
+| **Αρχείο ενημέρωσης** | [`update.json`](update.json) |
 
 Σύντομος οδηγός: **[INSTALL_ANDROID.md](INSTALL_ANDROID.md)**. Ιστορικό εκδόσεων: **[CHANGELOG.md](CHANGELOG.md)**.
 
@@ -318,15 +355,15 @@ Browser για Android με αποκλεισμό διαφημίσεων και t
 
 Η ενημέρωση είναι απλή και **δεν χάνεις** σελιδοδείκτες ή ρυθμίσεις:
 
-1. Κατέβασε το νέο εβδομαδιαίο `Aithra-*.apk`.
-2. Άνοιξέ το και πάτα **Εγκατάσταση**.
+1. Από την **1.5-beta**, το Aithra μπορεί να ελέγξει το GitHub για νεότερη έκδοση και να σε ρωτήσει πριν από τη λήψη. Μπορείς επίσης να κατεβάσεις μόνος σου το νέο εβδομαδιαίο `Aithra-*.apk`. Τρέχουσα δημόσια έκδοση: **1.6-beta**.
+2. Επιβεβαίωσε την ενημέρωση, ή άνοιξε το APK και πάτα **Εγκατάσταση**.
 3. Το Android αναβαθμίζει το Aithra **επί τόπου**. Μένουν σελιδοδείκτες, Speed Dial, θέματα και ρυθμίσεις.
 
 Όλες οι εκδόσεις έχουν το ίδιο package ID και την ίδια υπογραφή, οπότε η νέα εγκαθίσταται πάνω στην προηγούμενη. Δεν χρειάζεται απεγκατάσταση.
 
 ### Εγκατάσταση σε Android
 
-1. **Κατέβασε** το `Aithra-1.4-beta.apk` στο κινητό Android. Αν ο άμεσος σύνδεσμος δεν ανοίγει, χρησιμοποίησε τον [καθρέφτη στο Google Drive](https://drive.google.com/file/d/16NcFLrpgWb7ua6YBSvYmvuyN5joTNkyu/view?usp=drivesdk).
+1. **Κατέβασε** το `Aithra-1.6-beta.apk` στο κινητό Android από τον άμεσο σύνδεσμο λήψης.
 2. **Άνοιξε** το αρχείο από τις Λήψεις του browser ή από την εφαρμογή **Αρχεία**.
 3. Αν το Android εμφανίσει *«Για την ασφάλειά σας, το τηλέφωνό σας δεν επιτρέπεται να εγκαθιστά άγνωστες εφαρμογές από αυτή την πηγή»*, πάτα **Ρυθμίσεις** και ενεργοποίησε **Να επιτρέπεται από αυτή την πηγή**.
 4. Επίστρεψε και πάτα **Εγκατάσταση**.
@@ -334,16 +371,39 @@ Browser για Android με αποκλεισμό διαφημίσεων και t
 6. Προαιρετικός έλεγχος ακεραιότητας σε υπολογιστή:
 
 ```bash
-sha256sum Aithra-1.4-beta.apk
+sha256sum Aithra-1.6-beta.apk
 ```
 
-Το σωστό SHA-256 είναι `879ae43f940a1127ae696985b22da1ddce3c4ba42e1bb43abd06c330d6b2c7a4`.
+Το σωστό SHA-256 είναι `05c7d35574bb67fe46273d366086dc8f44d3080d65df3ce23b8ac9271f317c0b`.
 
-7. Για εβδομαδιαία ενημέρωση: κατέβασε το νέο APK και πάτα **Εγκατάσταση**. Το Android αναβαθμίζει το Aithra και κρατά σελιδοδείκτες, Speed Dial και θέματα.
+7. Για εβδομαδιαία ενημέρωση από την **1.5-beta**: χρησιμοποίησε **Ρυθμίσεις → Σχετικά → Έλεγχος ενημερώσεων**, ή κατέβασε το νέο APK και πάτα **Εγκατάσταση**. Το Android αναβαθμίζει το Aithra και κρατά σελιδοδείκτες, Speed Dial και θέματα. Ο ενσωματωμένος μηχανισμός ρωτά πάντα πριν από τη λήψη, επαληθεύει το SHA-256 και παραδίδει το APK στον εγκαταστάτη του Android.
 
 Αν κάτι πάει στραβά, δες την αντιμετώπιση προβλημάτων στο **[INSTALL_ANDROID.md](INSTALL_ANDROID.md)**.
 
 ### Δυνατότητες
+
+#### Κρυπτογραφημένο αντίγραφο ασφαλείας εκτός σύνδεσης (`.aithra`)
+
+Από την **1.6-beta**, το Aithra εξάγει και επαναφέρει αντίγραφο ασφαλείας **AES-256-GCM**:
+
+- Τύπος αρχείου: **`.aithra`**
+- Παραγωγή κλειδιού: **PBKDF2-HMAC-SHA256** με **120.000 επαναλήψεις**
+- Επαναφορά με **Συγχώνευση** (συνδυασμός με τα δεδομένα του κινητού) ή **Αντικατάσταση**
+- Το αρχείο μένει στη συσκευή ή σε αποθηκευτικό χώρο που επιλέγεις. Δεν ανεβαίνει σε server του προγραμματιστή.
+
+#### Τοπική μεταφορά μέσω Wi-Fi χωρίς server
+
+Μεταφορά δεδομένων Aithra στο ίδιο Wi-Fi, χωρίς cloud του Aithra:
+
+- Σύζευξη με **PIN 6 ψηφίων** και **κωδικό QR**
+- **Κινητό προς κινητό** (Android προς Android) και **κινητό προς υπολογιστή** μέσω browser
+- Η τοπική συνεδρία **σταματά αυτόματα μετά από 5 λεπτά**
+
+#### Τοπικό κρυπτογραφημένο θησαυροφυλάκιο κωδικών
+
+- Οι κωδικοί μένουν σε **τοπικό κρυπτογραφημένο θησαυροφυλάκιο** με **Android Keystore AES-256-GCM**
+- Η **αυτόματη συμπλήρωση Android WebView** συμπληρώνει αποθηκευμένες συνδέσεις
+- Τα δεδομένα του θησαυροφυλακίου δεν στέλνονται σε server του προγραμματιστή
 
 - **Ασπίδες ιδιωτικότητας:** αποκλεισμός διαφημίσεων και trackers εκτός σύνδεσης, μόνο HTTPS, αποκλεισμός cookies τρίτων, προστασία WebRTC, anti-fingerprinting, ιδιωτικές καρτέλες, βιομετρικό κλείδωμα.
 - **Αποκλεισμός διαφημίσεων στο YouTube:** δικτυακός αποκλεισμός, καθαρισμός JSON του player και αυτόματη παράλειψη / σίγαση αν εμφανιστεί pre-roll.
@@ -351,6 +411,7 @@ sha256sum Aithra-1.4-beta.apk
 - **Θέματα Material 3:** Φωτεινό / Σκούρο / Αυτόματο και οκτώ χρώματα (Αυγή, Μέντα, Λεβάντα, Άμμος, Μεσάνυχτα, Ωκεανός, Αμέθυστος, Γραφίτης OLED).
 - **Λειτουργία ανάγνωσης**, εύρεση στη σελίδα, desktop mode και σκούρες σελίδες.
 - **Εισαγωγή / εξαγωγή σελιδοδεικτών** σε HTML (συμβατό με Chrome / Firefox / Brave) και JSON.
+- **Ενσωματωμένος μηχανισμός ενημερώσεων από το GitHub:** αυτόματος έλεγχος του `Thanos1312/Aithra` το πολύ μία φορά ανά 24 ώρες, χειροκίνητος έλεγχος στις *Ρυθμίσεις → Σχετικά*, επιβεβαίωση πριν από κάθε λήψη, επαλήθευση SHA-256 και παράδοση στον εγκαταστάτη του Android.
 - **Android 8.0+** (API 26–34), μηχανή Android System WebView.
 
 ### Please Donate
