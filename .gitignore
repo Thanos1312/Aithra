@@ -1,0 +1,12 @@
+# Never commit signing material, local SDK paths, or APK binaries.
+*.apk
+*.aab
+*.ap_
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+local.properties
+keystore.properties
+signing.properties
