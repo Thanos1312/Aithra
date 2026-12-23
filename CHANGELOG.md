@@ -10,6 +10,30 @@ A Greek version of these notes follows the English section.
 
 ---
 
+## [1.5-beta] — Built-in GitHub Auto-Updater
+
+**In-app updates from GitHub, with user confirmation before every download.**
+
+### Added
+
+- Automatic and manual update checks against **`Thanos1312/Aithra`**:
+  - Primary source: GitHub Releases (`/releases/latest`), with automatic fallback to this repository’s `update.json`.
+  - Silent background check at most once every 24 hours on startup (no noisy errors if the device is offline or already up to date).
+  - New **Check for updates** option in **Settings → About**, with the current version shown (`1.5-beta`).
+- User confirmation and a safer install path:
+  - A Material 3 dialog shows the release notes and APK size. No download or install starts until the user taps **Update now**.
+  - Automatic download with a progress bar (and a cancel button), an allowlist of permitted HTTPS hosts, and **SHA-256** verification when a hash is provided.
+  - Automatic check for the *Install unknown apps* permission, with a direct jump to Android settings and automatic launch of the installer once permission is granted.
+
+### Verification
+
+- APK: `versionCode 6`, `versionName 1.5-beta`, `3,883,917` bytes (3.70 MB).
+- SHA-256: `9cc38ae2d3cd288b1bfdf044028e1e68e489870e005315f69210246631e6f4d9`.
+- Build, unit tests, and signature were checked on desktop (`apksigner verify` + `aapt2`, same certificate as `1.4-beta`).
+- This beta has **not yet been tested on a physical Android phone**.
+
+---
+
 ## [1.4-beta] — Please Donate & YouTube ad-blocking
 
 **Development support and a new YouTube ad-blocking layer.**
@@ -124,6 +148,20 @@ A Greek version of these notes follows the English section.
 Χωρίς διαφημίσεις, trackers, crypto ή telemetry, και καμία σύνδεση σε δικούς μας servers.  
 Πακέτο: `com.thanos.aithra`. Όλες οι εκδόσεις έχουν την ίδια υπογραφή, οπότε κάθε νέα εγκαθίσταται πάνω στην προηγούμενη.  
 Δεν υπάρχει στο Play Store· η εγκατάσταση γίνεται χειροκίνητα («εγκατάσταση άγνωστων εφαρμογών»).
+
+## 1.5-beta
+
+**Ενσωματωμένος μηχανισμός ενημερώσεων (GitHub Auto-Updater)**
+
+- **Αυτόματος & χειροκίνητος έλεγχος ενημερώσεων από το GitHub** (`Thanos1312/Aithra`):
+  - Πρωτεύουσα πηγή: GitHub Releases (`/releases/latest`), με αυτόματο fallback στο `update.json` του repository.
+  - Αυτόματος σιωπηλός έλεγχος στο παρασκήνιο το πολύ μία φορά ανά 24 ώρες κατά την εκκίνηση (χωρίς ενοχλητικά σφάλματα αν η συσκευή είναι εκτός σύνδεσης ή ήδη ενημερωμένη).
+  - Νέα επιλογή **«Έλεγχος ενημερώσεων»** στις *Ρυθμίσεις → Σχετικά* με ένδειξη της τρέχουσας έκδοσης (`1.5-beta`).
+- **Επιβεβαίωση χρήστη & ασφαλής εγκατάσταση:**
+  - Εμφανίζεται παράθυρο Material 3 με σημειώσεις έκδοσης και μέγεθος APK — καμία λήψη ή εγκατάσταση δεν ξεκινά χωρίς ο χρήστης να πατήσει **«Ενημέρωση τώρα»**.
+  - Αυτόματη λήψη με μπάρα προόδου (και κουμπί ακύρωσης), έλεγχος allowlist επιτρεπόμενων HTTPS hosts και επαλήθευση **SHA-256** (όταν παρέχεται).
+  - Αυτόματος έλεγχος άδειας *«Εγκατάσταση άγνωστων εφαρμογών»* με άμεσο άνοιγμα των ρυθμίσεων Android και αυτόματη εκκίνηση του εγκαταστάτη μόλις δοθεί η άδεια.
+- **Σημείωση ελέγχου:** Το APK (`versionCode 6`, `versionName 1.5-beta`, `3.883.917 bytes`, SHA-256 `9cc38ae2d3cd288b1bfdf044028e1e68e489870e005315f69210246631e6f4d9`) έχει ελεγχθεί ως προς το build, τα unit tests και την υπογραφή στον υπολογιστή (`apksigner verify` + `aapt2`, ίδιο πιστοποιητικό με την `1.4-beta`), **δεν έχει δοκιμαστεί ακόμα σε φυσικό τηλέφωνο Android**.
 
 ## 1.4-beta
 
