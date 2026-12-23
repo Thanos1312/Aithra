@@ -239,7 +239,7 @@ The layout is built for phones, including large text (up to 2×) and narrow scre
 
 <div align="center">
 
-### [Please Donate ❤️](https://revolut.me/giouva)
+**[Please Donate ❤️](https://revolut.me/giouva)**
 
 **Aithra is 100% free.** No ads. No tracking. No subscription.
 
@@ -357,7 +357,7 @@ sha256sum Aithra-1.4-beta.apk
 
 <div align="center">
 
-### [Please Donate ❤️](https://revolut.me/giouva)
+**[Please Donate ❤️](https://revolut.me/giouva)**
 
 Το **Aithra είναι 100% δωρεάν**. Χωρίς διαφημίσεις. Χωρίς tracking.
 
