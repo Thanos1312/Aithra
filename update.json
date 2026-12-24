@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6-beta",
-  "apkUrl": "https://focus-nest-studio.vercel.app/downloads/Aithra-1.6-beta.apk",
-  "sha256": "05c7d35574bb67fe46273d366086dc8f44d3080d65df3ce23b8ac9271f317c0b",
-  "sizeBytes": 3933733,
-  "releaseNotes": "Offline AES-256-GCM encrypted .aithra backup; Zero-Server Local Wi-Fi Transfer with 6-digit PIN and QR (Android-to-Android and Android-to-PC); Local Encrypted Password Vault with Android Autofill; GitHub Auto-Updater."
+  "versionCode": 8,
+  "versionName": "1.7-beta",
+  "apkUrl": "https://github.com/Thanos1312/Aithra/releases/download/v1.7-beta/Aithra-1.7-beta.apk",
+  "sha256": "7f54168b5aef94a480bf6b707ae42bf561e9527233ab2639e4cef8cc9a85779d",
+  "sizeBytes": 3946585,
+  "releaseNotes": "Please Donate now opens PayPal. English interface on non-Greek devices (Greek devices keep Greek). The About screen shows the installed version."
 }

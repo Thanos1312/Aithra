@@ -1,14 +1,14 @@
 <div align="center">
 
-# Aithra Browser — Privacy-Focused Android Browser (`v1.6 Beta`)
+# Aithra Browser — Privacy-Focused Android Browser (`v1.7 Beta`)
 
 **Private browsing, clean as a clear sky.**  
 A free Android browser with built-in ad and tracker blocking, private tabs, Speed Dial, and Material 3 themes. No ads, no telemetry, and no developer servers.
 
 [![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#android-80-compatibility)
-[![Version 1.6-beta](https://img.shields.io/badge/Version-1.6--beta-6C4DFF?style=for-the-badge)](CHANGELOG.md)
+[![Version 1.7-beta](https://img.shields.io/badge/Version-1.7--beta-6C4DFF?style=for-the-badge)](CHANGELOG.md)
 [![Weekly Updates](https://img.shields.io/badge/Updates-Weekly-0EA5E9?style=for-the-badge)](#weekly-updates)
-[![Please Donate](https://img.shields.io/badge/Please%20Donate-Revolut-EC4899?style=for-the-badge)](https://revolut.me/giouva)
+[![Please Donate](https://img.shields.io/badge/Please%20Donate-PayPal-EC4899?style=for-the-badge)](https://www.paypal.com/donate/?business=thanos1312%40gmail.com&currency_code=EUR)
 
 **[Screenshots](#screenshots)** · **[Download APK](#download)** · **[Weekly Updates](#weekly-updates)** · **[Install](#install-on-android)** · **[Features](#key-features)** · **[Donate](#please-donate)** · **[Ελληνικά](#ελληνικά)**
 
@@ -39,6 +39,22 @@ Real Aithra screens from the current Android build.
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/privacy-shields.png" alt="Aithra Privacy &amp; security settings with ad, tracker, cookie, and fingerprinting shields" width="240">
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/settings-donate.png" alt="Aithra Settings with the Please Donate option" width="240">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Privacy &amp; Shields</strong><br>Ad and tracker blocking, cookie controls, and anti-fingerprinting</td>
+    <td align="center"><strong>Settings &amp; Please Donate</strong><br>All settings in one place, plus an optional PayPal donation</td>
+  </tr>
+</table>
+
+
 ---
 
 ## What Aithra is
@@ -62,12 +78,12 @@ Aithra is **100% free**. It is distributed as an APK, outside Google Play. Packa
 
 | | |
 |---|---|
-| **Direct APK** | [Aithra-1.6-beta.apk](https://focus-nest-studio.vercel.app/downloads/Aithra-1.6-beta.apk) · **3.75 MB** (`3,933,733` bytes) |
+| **Direct APK** | [Aithra-1.7-beta.apk](https://github.com/Thanos1312/Aithra/releases/download/v1.7-beta/Aithra-1.7-beta.apk) · **3.76 MB** (`3,946,585` bytes) |
 | **Package ID** | `com.thanos.aithra` |
-| **Version** | `1.6-beta` (`versionCode 7`) |
+| **Version** | `1.7-beta` (`versionCode 8`) |
 | **Android** | 8.0+ (API 26–34) |
 | **Signature** | APK Signature Scheme v2 verified |
-| **SHA-256** | `05c7d35574bb67fe46273d366086dc8f44d3080d65df3ce23b8ac9271f317c0b` |
+| **SHA-256** | `7f54168b5aef94a480bf6b707ae42bf561e9527233ab2639e4cef8cc9a85779d` |
 | **Update manifest** | [`update.json`](update.json) |
 
 Need a shorter install sheet? See **[INSTALL_ANDROID.md](INSTALL_ANDROID.md)**. Full version history: **[CHANGELOG.md](CHANGELOG.md)**.
@@ -87,7 +103,7 @@ Each weekly APK typically includes:
 
 Updating is simple and keeps your data:
 
-1. From **1.5-beta** onward, Aithra can check GitHub for a newer build and ask you before downloading. You can also download the new weekly `Aithra-*.apk` yourself. Current public build: **1.6-beta**.
+1. From **1.5-beta** onward, Aithra can check GitHub for a newer build and ask you before downloading. You can also download the new weekly `Aithra-*.apk` yourself. Current public build: **1.7-beta**.
 2. Confirm the update, or open the downloaded APK and tap **Install**.
 3. Android upgrades Aithra **in place**. Your bookmarks, Speed Dial, themes, and settings stay on the phone.
 
@@ -101,11 +117,11 @@ Complete step-by-step guide. The same steps work for the first install and for w
 
 ### 1. Download the APK
 
-On your Android phone, download [`Aithra-1.6-beta.apk`](https://focus-nest-studio.vercel.app/downloads/Aithra-1.6-beta.apk).
+On your Android phone, download [`Aithra-1.7-beta.apk`](https://github.com/Thanos1312/Aithra/releases/download/v1.7-beta/Aithra-1.7-beta.apk).
 
 ### 2. Open the downloaded file
 
-Open `Aithra-1.6-beta.apk` from your browser’s **Downloads** list or from the **Files** app.
+Open `Aithra-1.7-beta.apk` from your browser’s **Downloads** list or from the **Files** app.
 
 ### 3. Allow installs from this source
 
@@ -129,13 +145,13 @@ Tap **More details** → **Install anyway**.
 On a computer, after downloading the APK:
 
 ```bash
-sha256sum Aithra-1.6-beta.apk
+sha256sum Aithra-1.7-beta.apk
 ```
 
 The hash must be:
 
 ```text
-05c7d35574bb67fe46273d366086dc8f44d3080d65df3ce23b8ac9271f317c0b
+7f54168b5aef94a480bf6b707ae42bf561e9527233ab2639e4cef8cc9a85779d
 ```
 
 ### 7. Weekly updates
@@ -244,7 +260,7 @@ Move Aithra data between devices on the same Wi-Fi, with no Aithra cloud:
 From **1.5-beta**, Aithra can update itself from **`Thanos1312/Aithra`**:
 
 - **Automatic check** in the background at most once every **24 hours** on startup. If the phone is offline or already up to date, the check stays quiet.
-- **Manual check** in **Settings → About**, with the current version shown (`1.6-beta`).
+- **Manual check** in **Settings → About**, with the current version shown (`1.7-beta`).
 - Primary source is GitHub Releases (`/releases/latest`), with fallback to this repository’s [`update.json`](update.json).
 - A Material 3 dialog shows the release notes and APK size. **Nothing downloads or installs until you confirm.**
 - Download progress with a cancel button, an HTTPS host allowlist, and **SHA-256** verification when a hash is provided.
@@ -267,7 +283,7 @@ The layout is built for phones, including large text (up to 2×) and narrow scre
 - Opera-inspired bottom bar: address field, Back, Forward, Home, Tabs, Menu
 - Tab grid or list, Regular / Private sections, tab search, restore recently closed tabs
 - Settings grouped into Appearance, Search, Privacy & security, Content, Filter lists, Data, and About
-- Greek interface, plus this bilingual project page
+- English interface on non-Greek devices, Greek interface on Greek devices, plus this bilingual project page
 
 ---
 
@@ -275,13 +291,13 @@ The layout is built for phones, including large text (up to 2×) and narrow scre
 
 <div align="center">
 
-**[Please Donate ❤️](https://revolut.me/giouva)**
+**[Please Donate ❤️](https://www.paypal.com/donate/?business=thanos1312%40gmail.com&currency_code=EUR)**
 
 **Aithra is 100% free.** No ads. No tracking. No subscription.
 
-If the browser is useful to you, a small donation via Revolut helps keep weekly filter updates, privacy work, and bug fixes going.
+If the browser is useful to you, a small donation via PayPal helps keep weekly filter updates, privacy work, and bug fixes going.
 
-**[https://revolut.me/giouva](https://revolut.me/giouva)**
+**[https://www.paypal.com/donate/?business=thanos1312%40gmail.com&currency_code=EUR](https://www.paypal.com/donate/?business=thanos1312%40gmail.com&currency_code=EUR)**
 
 </div>
 
@@ -297,7 +313,7 @@ Inside the app, **Please Donate** is a quiet button in the main menu, in Setting
 
 </div>
 
-**Aithra Browser** είναι δωρεάν browser για **Android 8.0+** με έμφαση στην ιδιωτικότητα. Έκδοση **`v1.6 Beta`**. Χωρίς διαφημίσεις, χωρίς tracking, χωρίς λογαριασμό και χωρίς σύνδεση σε δικούς μας servers.
+**Aithra Browser** είναι δωρεάν browser για **Android 8.0+** με έμφαση στην ιδιωτικότητα. Έκδοση **`v1.7 Beta`**. Χωρίς διαφημίσεις, χωρίς tracking, χωρίς λογαριασμό και χωρίς σύνδεση σε δικούς μας servers.
 
 ### Στιγμιότυπα
 
@@ -322,9 +338,25 @@ Inside the app, **Please Donate** is a quiet button in the main menu, in Setting
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="assets/privacy-shields.png" alt="Ρυθμίσεις απορρήτου Aithra με ασπίδες για διαφημίσεις, trackers, cookies και fingerprinting" width="240">
+    </td>
+    <td align="center" width="50%">
+      <img src="assets/settings-donate.png" alt="Ρυθμίσεις Aithra με την επιλογή Please Donate" width="240">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Απόρρητο &amp; ασπίδες</strong><br>Αποκλεισμός διαφημίσεων και trackers, cookies και anti-fingerprinting</td>
+    <td align="center"><strong>Ρυθμίσεις &amp; Please Donate</strong><br>Όλες οι ρυθμίσεις μαζί και προαιρετική δωρεά μέσω PayPal</td>
+  </tr>
+</table>
+
+
 ### Τι είναι το Aithra
 
-Browser για Android με αποκλεισμό διαφημίσεων και trackers, ιδιωτικές καρτέλες, Speed Dial, θέματα Material 3, λειτουργία ανάγνωσης και εισαγωγή/εξαγωγή σελιδοδεικτών. Από την **1.6-beta** υπάρχουν κρυπτογραφημένο αντίγραφο ασφαλείας `.aithra`, τοπική μεταφορά μέσω Wi-Fi και τοπικό θησαυροφυλάκιο κωδικών. Από την **1.5-beta** υπάρχει ενσωματωμένος μηχανισμός ενημερώσεων από το GitHub (`Thanos1312/Aithra`), που ρωτά πάντα πριν από τη λήψη. Οι ενημερώσεις έρχονται κάθε εβδομάδα και εγκαθίστανται πάνω στην προηγούμενη έκδοση, χωρίς να χάνονται τα δεδομένα σου.
+Browser για Android με αποκλεισμό διαφημίσεων και trackers, ιδιωτικές καρτέλες, Speed Dial, θέματα Material 3, λειτουργία ανάγνωσης και εισαγωγή/εξαγωγή σελιδοδεικτών. Από την **1.7-beta** υπάρχουν κρυπτογραφημένο αντίγραφο ασφαλείας `.aithra`, τοπική μεταφορά μέσω Wi-Fi και τοπικό θησαυροφυλάκιο κωδικών. Από την **1.5-beta** υπάρχει ενσωματωμένος μηχανισμός ενημερώσεων από το GitHub (`Thanos1312/Aithra`), που ρωτά πάντα πριν από τη λήψη. Οι ενημερώσεις έρχονται κάθε εβδομάδα και εγκαθίστανται πάνω στην προηγούμενη έκδοση, χωρίς να χάνονται τα δεδομένα σου.
 
 Πακέτο: `com.thanos.aithra`. Δεν υπάρχει στο Google Play.
 
@@ -332,12 +364,12 @@ Browser για Android με αποκλεισμό διαφημίσεων και t
 
 | | |
 |---|---|
-| **Άμεση λήψη APK** | [Aithra-1.6-beta.apk](https://focus-nest-studio.vercel.app/downloads/Aithra-1.6-beta.apk) · **3.75 MB** (`3.933.733` bytes) |
+| **Άμεση λήψη APK** | [Aithra-1.7-beta.apk](https://github.com/Thanos1312/Aithra/releases/download/v1.7-beta/Aithra-1.7-beta.apk) · **3.76 MB** (`3.946.585` bytes) |
 | **Package ID** | `com.thanos.aithra` |
-| **Έκδοση** | `1.6-beta` (`versionCode 7`) |
+| **Έκδοση** | `1.7-beta` (`versionCode 8`) |
 | **Android** | 8.0+ (API 26–34) |
 | **Υπογραφή** | APK Signature Scheme v2 verified |
-| **SHA-256** | `05c7d35574bb67fe46273d366086dc8f44d3080d65df3ce23b8ac9271f317c0b` |
+| **SHA-256** | `7f54168b5aef94a480bf6b707ae42bf561e9527233ab2639e4cef8cc9a85779d` |
 | **Αρχείο ενημέρωσης** | [`update.json`](update.json) |
 
 Σύντομος οδηγός: **[INSTALL_ANDROID.md](INSTALL_ANDROID.md)**. Ιστορικό εκδόσεων: **[CHANGELOG.md](CHANGELOG.md)**.
@@ -355,7 +387,7 @@ Browser για Android με αποκλεισμό διαφημίσεων και t
 
 Η ενημέρωση είναι απλή και **δεν χάνεις** σελιδοδείκτες ή ρυθμίσεις:
 
-1. Από την **1.5-beta**, το Aithra μπορεί να ελέγξει το GitHub για νεότερη έκδοση και να σε ρωτήσει πριν από τη λήψη. Μπορείς επίσης να κατεβάσεις μόνος σου το νέο εβδομαδιαίο `Aithra-*.apk`. Τρέχουσα δημόσια έκδοση: **1.6-beta**.
+1. Από την **1.5-beta**, το Aithra μπορεί να ελέγξει το GitHub για νεότερη έκδοση και να σε ρωτήσει πριν από τη λήψη. Μπορείς επίσης να κατεβάσεις μόνος σου το νέο εβδομαδιαίο `Aithra-*.apk`. Τρέχουσα δημόσια έκδοση: **1.7-beta**.
 2. Επιβεβαίωσε την ενημέρωση, ή άνοιξε το APK και πάτα **Εγκατάσταση**.
 3. Το Android αναβαθμίζει το Aithra **επί τόπου**. Μένουν σελιδοδείκτες, Speed Dial, θέματα και ρυθμίσεις.
 
@@ -363,7 +395,7 @@ Browser για Android με αποκλεισμό διαφημίσεων και t
 
 ### Εγκατάσταση σε Android
 
-1. **Κατέβασε** το `Aithra-1.6-beta.apk` στο κινητό Android από τον άμεσο σύνδεσμο λήψης.
+1. **Κατέβασε** το `Aithra-1.7-beta.apk` στο κινητό Android από τον άμεσο σύνδεσμο λήψης.
 2. **Άνοιξε** το αρχείο από τις Λήψεις του browser ή από την εφαρμογή **Αρχεία**.
 3. Αν το Android εμφανίσει *«Για την ασφάλειά σας, το τηλέφωνό σας δεν επιτρέπεται να εγκαθιστά άγνωστες εφαρμογές από αυτή την πηγή»*, πάτα **Ρυθμίσεις** και ενεργοποίησε **Να επιτρέπεται από αυτή την πηγή**.
 4. Επίστρεψε και πάτα **Εγκατάσταση**.
@@ -371,10 +403,10 @@ Browser για Android με αποκλεισμό διαφημίσεων και t
 6. Προαιρετικός έλεγχος ακεραιότητας σε υπολογιστή:
 
 ```bash
-sha256sum Aithra-1.6-beta.apk
+sha256sum Aithra-1.7-beta.apk
 ```
 
-Το σωστό SHA-256 είναι `05c7d35574bb67fe46273d366086dc8f44d3080d65df3ce23b8ac9271f317c0b`.
+Το σωστό SHA-256 είναι `7f54168b5aef94a480bf6b707ae42bf561e9527233ab2639e4cef8cc9a85779d`.
 
 7. Για εβδομαδιαία ενημέρωση από την **1.5-beta**: χρησιμοποίησε **Ρυθμίσεις → Σχετικά → Έλεγχος ενημερώσεων**, ή κατέβασε το νέο APK και πάτα **Εγκατάσταση**. Το Android αναβαθμίζει το Aithra και κρατά σελιδοδείκτες, Speed Dial και θέματα. Ο ενσωματωμένος μηχανισμός ρωτά πάντα πριν από τη λήψη, επαληθεύει το SHA-256 και παραδίδει το APK στον εγκαταστάτη του Android.
 
@@ -418,12 +450,12 @@ sha256sum Aithra-1.6-beta.apk
 
 <div align="center">
 
-**[Please Donate ❤️](https://revolut.me/giouva)**
+**[Please Donate ❤️](https://www.paypal.com/donate/?business=thanos1312%40gmail.com&currency_code=EUR)**
 
 Το **Aithra είναι 100% δωρεάν**. Χωρίς διαφημίσεις. Χωρίς tracking.
 
-Αν σε βοηθά, μια μικρή δωρεά μέσω Revolut στηρίζει τις εβδομαδιαίες ενημερώσεις.
+Αν σε βοηθά, μια μικρή δωρεά μέσω PayPal στηρίζει τις εβδομαδιαίες ενημερώσεις.
 
-**[https://revolut.me/giouva](https://revolut.me/giouva)**
+**[https://www.paypal.com/donate/?business=thanos1312%40gmail.com&currency_code=EUR](https://www.paypal.com/donate/?business=thanos1312%40gmail.com&currency_code=EUR)**
 
 </div>
