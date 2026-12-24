@@ -10,6 +10,16 @@ A Greek version of these notes follows the English section.
 
 ---
 
+## [1.7-beta] — PayPal donations and English interface
+
+- **Please Donate** now opens PayPal Donate ([https://www.paypal.com/donate/?business=thanos1312%40gmail.com&currency_code=EUR](https://www.paypal.com/donate/?business=thanos1312%40gmail.com&currency_code=EUR)). It stays a quiet option in the main menu, in Settings (including About), and as a small chip on the home screen. No pop-ups.
+- **English interface** on devices whose language is not Greek. Greek devices keep the Greek interface. Default Speed Dial labels and the tab switcher follow the same rule.
+- The **About** screen now shows the installed version instead of a fixed label.
+- APK: `versionCode 8`, `versionName 1.7-beta`, `3,946,585` bytes (3.76 MB).
+- SHA-256: `7f54168b5aef94a480bf6b707ae42bf561e9527233ab2639e4cef8cc9a85779d`.
+- Direct download: [Aithra-1.7-beta.apk](https://github.com/Thanos1312/Aithra/releases/download/v1.7-beta/Aithra-1.7-beta.apk).
+- Same signing key as earlier builds, so it installs over the previous beta and keeps your data.
+
 ## [1.6-beta] — Encrypted backup, local Wi-Fi transfer, and password vault
 
 **Offline encrypted backup, zero-server local transfer, and a local password vault. The GitHub auto-updater from 1.5-beta remains available.**
@@ -66,7 +76,7 @@ A Greek version of these notes follows the English section.
 
 ### Added
 
-- Quiet **Please Donate** button that opens [https://revolut.me/giouva](https://revolut.me/giouva) in the Revolut app or the browser, with a safe fallback inside Aithra. It appears in the main menu, in Settings (including About), and as a small chip at the bottom of the home screen. No pop-ups.
+- Quiet **Please Donate** button that opens [https://www.paypal.com/donate/?business=thanos1312%40gmail.com&currency_code=EUR](https://www.paypal.com/donate/?business=thanos1312%40gmail.com&currency_code=EUR) in the PayPal app or the browser, with a safe fallback inside Aithra. It appears in the main menu, in Settings (including About), and as a small chip at the bottom of the home screen. No pop-ups.
 - New YouTube ad-blocking layer (when blocking is enabled):
   - Network blocking of ad endpoints (`doubleclick.net`, `googlesyndication.com`, `googleadservices.com`, `/pagead/`, `/api/stats/ads`, `/ptracking`, `/get_midroll_info`, and ad parameters `oad=` / `adformat=` / `ctier=L` on `googlevideo.com/videoplayback`) without blocking regular videos.
   - Dedicated CSS and JavaScript for `youtube.com` / `m.youtube.com` that hides ad slots, strips `adPlacements` / `playerAds` / `adSlots` from player responses, and automatically mutes / skips a pre-roll if one still appears.
@@ -175,6 +185,13 @@ A Greek version of these notes follows the English section.
 Πακέτο: `com.thanos.aithra`. Όλες οι εκδόσεις έχουν την ίδια υπογραφή, οπότε κάθε νέα εγκαθίσταται πάνω στην προηγούμενη.  
 Δεν υπάρχει στο Play Store· η εγκατάσταση γίνεται χειροκίνητα («εγκατάσταση άγνωστων εφαρμογών»).
 
+## 1.7-beta
+
+- Το **«Please Donate»** ανοίγει πλέον το PayPal Donate αντί για τον προηγούμενο σύνδεσμο δωρεάς.
+- **Αγγλικό περιβάλλον** σε συσκευές που δεν είναι στα ελληνικά. Οι ελληνικές συσκευές κρατούν το ελληνικό περιβάλλον.
+- Η οθόνη **Σχετικά** δείχνει πλέον την εγκατεστημένη έκδοση.
+- APK: `versionCode 8`, `versionName 1.7-beta`, `3.946.585 bytes`, SHA-256 `7f54168b5aef94a480bf6b707ae42bf561e9527233ab2639e4cef8cc9a85779d`.
+
 ## 1.6-beta
 
 **Κρυπτογραφημένο αντίγραφο ασφαλείας, τοπική μεταφορά Wi-Fi και θησαυροφυλάκιο κωδικών**
@@ -211,7 +228,7 @@ A Greek version of these notes follows the English section.
 
 **Υποστήριξη ανάπτυξης («Please Donate») και αποκλεισμός διαφημίσεων στο YouTube**
 
-- Νέο διακριτικό κουμπί **«Please Donate»** (ανοίγει το `https://revolut.me/giouva` στην εφαρμογή Revolut ή στον browser, με ασφαλές fallback μέσα στο Aithra) στο κύριο μενού, στις Ρυθμίσεις (και στην ενότητα «Σχετικά») και ως μικρό chip στο κάτω μέρος της αρχικής οθόνης — χωρίς popups ή ενοχλητικά παράθυρα.
+- Νέο διακριτικό κουμπί **«Please Donate»** (ανοίγει το `https://www.paypal.com/donate/?business=thanos1312%40gmail.com&currency_code=EUR` στην εφαρμογή PayPal ή στον browser, με ασφαλές fallback μέσα στο Aithra) στο κύριο μενού, στις Ρυθμίσεις (και στην ενότητα «Σχετικά») και ως μικρό chip στο κάτω μέρος της αρχικής οθόνης — χωρίς popups ή ενοχλητικά παράθυρα.
 - **Νέο επίπεδο αποκλεισμού διαφημίσεων για το YouTube** (όταν ο αποκλεισμός είναι ενεργός):
   - Δικτυακός αποκλεισμός ad endpoints (`doubleclick.net`, `googlesyndication.com`, `googleadservices.com`, `/pagead/`, `/api/stats/ads`, `/ptracking`, `/get_midroll_info` και παραμέτρων διαφημίσεων `oad=` / `adformat=` / `ctier=L` στο `googlevideo.com/videoplayback`), χωρίς να μπλοκάρονται τα κανονικά βίντεο.
   - Ειδικό CSS και JavaScript για `youtube.com` / `m.youtube.com` που κρύβει ad slots, καθαρίζει τα `adPlacements` / `playerAds` / `adSlots` από τις απαντήσεις του player και κάνει αυτόματη σίγαση/παράλειψη αν εμφανιστεί pre-roll διαφήμιση.
